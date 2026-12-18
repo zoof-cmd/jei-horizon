@@ -1,6 +1,6 @@
 id = "jei_horizon"
 name = "Just Enough Items (Horizon Core API port)"
-version = "0.1.0"
+version = "0.1.1"
 description = "Horizon port of mezz's Just Enough Items, moved from direct SDK calls onto Horizon Core API: item list, recipes (R) and uses (U) of any item from vanilla, every mod and data packs, JEI search, bookmarks, cheat mode and recipe transfer."
 authors = ["mezz", "Nexus", "TameemZ", "Horizon Core API contributors (port)"]
 license = "MIT"
@@ -11,7 +11,7 @@ capabilities = ["registries"]
 [native]
 game = "26.3"
 # Tested on nightly-2026-12-13-83fb8bb, 2026-12-14.
-horizon = "83fb8bb8165b996689d031a7b962da7b6cabf180"
+horizon = "90b0715334369c29a0ce3ad94cbcfaa97a7435f5"
 mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"
 
 [dependencies]
